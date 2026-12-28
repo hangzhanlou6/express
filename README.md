@@ -2,8 +2,6 @@
 
 官网：[www.express-vpn.shop](https://www.express-vpn.shop)
 
-[![Express 加速器公开页面主图](assets/og-image.png)](https://www.express-vpn.shop)
-
 跨区影音、AI 工具、日常浏览——Express 加速器没有让 47 个节点孤零零地待在页面上，而是顺手告诉你这些选择可能拿来做什么。对还在整理需求的人，这种“先说用途”的表达很加分。
 
 可以先去[翻一眼它的场景入口](https://www.express-vpn.shop)，看看哪一项最接近自己的日常。
